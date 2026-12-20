@@ -1,0 +1,5 @@
+summary: Library for decimal floating point arithmetic
+webpage: https://www.bytereef.org/mpdecimal/
+version: 4.0.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libmpdec-4.0.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: d0c2181ed74a99232091bd1a6769889ca2fffc17fe47ab76e04fd4b8f7a671ea

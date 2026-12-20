@@ -1,0 +1,5 @@
+summary: Cryptographic and SSL/TLS library
+webpage: https://tls.mbed.org
+version: 4.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/mbedtls-4.3.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 25dd86e9e02a0292226016c45b97d575fc3ca266d905f6ec229dd77cc95f6eed

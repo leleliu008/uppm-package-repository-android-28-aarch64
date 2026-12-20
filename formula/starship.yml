@@ -1,0 +1,5 @@
+summary: The minimal, blazing-fast, and infinitely customizable prompt for any shell
+webpage: https://starship.rs/
+version: 1.28.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/starship-1.28.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: f30d5f6682bb2bd91b4576774604d036f03205c5495b99d71fa5651dee7eae86

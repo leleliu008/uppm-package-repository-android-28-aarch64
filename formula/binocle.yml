@@ -1,0 +1,5 @@
+summary: A graphical tool to visualize binary data
+webpage: https://github.com/sharkdp/binocle
+version: 0.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/binocle-0.3.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 2f4980590b368f98fffb045e2c7603e674ae25ca8546086096d9de51309d5161

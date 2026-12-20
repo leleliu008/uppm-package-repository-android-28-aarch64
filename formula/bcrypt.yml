@@ -1,0 +1,5 @@
+summary: Cross platform file encryption utility using blowfish
+webpage: https://bcrypt.sourceforge.io/
+version: 1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/bcrypt-1.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: 19ee47acadbab8919e975161145b2be2c3556cbc91c532390a224ec951afe842

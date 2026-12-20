@@ -1,0 +1,5 @@
+summary: C library for multimedia protocols such as SIP, SDP, RTP and more
+webpage: https://www.pjsip.org/
+version: 2.18
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/pjsip-2.18-android-28-arm64-v8a.release.tar.xz
+bin-sha: 313fd83321e4b618fcd372e2905af8bb64e5c0fd6bde01159a96ea958440ea42

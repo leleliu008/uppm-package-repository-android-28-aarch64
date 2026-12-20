@@ -1,0 +1,5 @@
+summary: Like grep but for binary strings
+webpage: https://github.com/tmbinc/bgrep
+version: 0.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/bgrep-0.3-android-28-arm64-v8a.release.tar.xz
+bin-sha: 2d34447c65bc25257c48c681865ac3a07ae03f2ae2db903ab3683d85ee6a53f3

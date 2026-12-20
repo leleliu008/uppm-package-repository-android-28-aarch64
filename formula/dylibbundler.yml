@@ -1,0 +1,5 @@
+summary: Utility to bundle libraries into executables for macOS
+webpage: https://github.com/auriamg/macdylibbundler
+version: 1.0.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/dylibbundler-1.0.5-android-28-arm64-v8a.release.tar.xz
+bin-sha: d0defe23b713ede6321332cc7d99955ea91e3d26bd57e177626e4ade1bf31236

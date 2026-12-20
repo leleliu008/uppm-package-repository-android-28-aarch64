@@ -1,0 +1,5 @@
+summary: BSD tar
+webpage: https://www.libarchive.org/
+version: 3.8.11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/bsdtar-3.8.11-android-28-arm64-v8a.release.tar.xz
+bin-sha: b0f149f3b45bb49c457297ee9eb2a890c1dcf87ca04b129bbaac5323e28921f0

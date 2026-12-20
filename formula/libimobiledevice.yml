@@ -1,0 +1,5 @@
+summary: C library to communicate with iOS devices natively
+webpage: https://www.libimobiledevice.org/
+version: 1.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libimobiledevice-1.4.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 0b52e3ce041107f225be5a2d77da8232e723efaf8c1d6ec7d6d758f321bb36c9

@@ -1,0 +1,5 @@
+summary: Swiss army knife for Debian repository management
+webpage: https://www.aptly.info/
+version: 1.6.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/aptly-1.6.3-android-28-arm64-v8a.release.tar.xz
+bin-sha: ce97a950a5a339fceba6896caedff586845f586a1fc212b1f48aaff5a820ef60

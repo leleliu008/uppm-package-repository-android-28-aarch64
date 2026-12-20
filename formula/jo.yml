@@ -1,0 +1,5 @@
+summary: JSON output from a shell
+webpage: https://github.com/jpmens/jo
+version: 1.9
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/jo-1.9-android-28-arm64-v8a.release.tar.xz
+bin-sha: 4a94aa9d98ab2b62c941168a660ccfba2a704932856dac3fa718fc493899cd56

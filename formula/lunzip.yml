@@ -1,0 +1,5 @@
+summary: Decompressor for lzip files
+webpage: https://www.nongnu.org/lzip/lunzip.html
+version: 1.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/lunzip-1.16-android-28-arm64-v8a.release.tar.xz
+bin-sha: a5adb0f43e402304dc2393059538c855ad54782a014ffcd7cfaf1abc4ea606dd

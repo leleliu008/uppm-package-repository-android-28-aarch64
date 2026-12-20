@@ -1,0 +1,5 @@
+summary: Cryptography and SSL/TLS Toolkit
+webpage: https://openssl.org
+version: 2.0.16
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/openssl-fips-2.0.16-android-28-arm64-v8a.release.tar.xz
+bin-sha: ed6a190660068c786f6d7c855713dab56f01d3484fdbe291ce04235fddbf30fe

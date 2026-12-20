@@ -1,0 +1,5 @@
+summary: DICOM WSI read library
+webpage: https://github.com/ImagingDataCommons/libdicom
+version: 1.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libdicom-1.3.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 605e0bc9e73b317aa3b6387cb9e4999405b56b913722285f9aad70382b46da1c

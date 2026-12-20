@@ -1,0 +1,5 @@
+summary: Rust toolchain installer
+webpage: https://github.com/rust-lang/rustup
+version: 1.29.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/rustup-init-1.29.4-android-28-arm64-v8a.release.tar.xz
+bin-sha: fb8c7896f91372fd338567dd1922d0d5760f0a6fc2926f926f61f45f59188ab9

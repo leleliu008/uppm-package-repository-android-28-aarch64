@@ -1,0 +1,5 @@
+summary: Linux Capability Library
+webpage: https://mirrors.edge.kernel.org/
+version: 2.78
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libcap-2.78-android-28-arm64-v8a.release.tar.xz
+bin-sha: 5bade712fccc07d1a845720cce1fbf874449b84babff12c3c363eb37ff7bac67

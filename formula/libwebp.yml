@@ -1,0 +1,5 @@
+summary: Image format providing lossless and lossy compression for web images
+webpage: https://developers.google.com/speed/webp
+version: 1.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libwebp-1.6.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 6bf6d0db03028613918c50488c98615f86cdf5bf280100294e03ac69f71cc30f

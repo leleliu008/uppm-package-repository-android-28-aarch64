@@ -1,0 +1,5 @@
+summary: Toolkit library for asynchronous network I/O with protocol stacks
+webpage: https://github.com/baresip/re
+version: 4.14.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libre-4.14.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 5ae4836a1d0062acb8f016d6fd759bf9fe47b1472e9e5e928b418f098305e38d

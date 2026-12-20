@@ -1,0 +1,5 @@
+summary: Library providing read access on ZIP-archives
+webpage: https://github.com/gdraheim/zziplib
+version: 0.13.80
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libzzip-0.13.80-android-28-arm64-v8a.release.tar.xz
+bin-sha: dd9b03c93169c95f91547ebffe6d21cf391fdaaba1f0cf64eb012c13be73c25f

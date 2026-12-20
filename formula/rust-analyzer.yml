@@ -1,0 +1,5 @@
+summary: A Rust compiler front-end for IDEs
+webpage: https://rust-analyzer.github.io/
+version: 2026-12-14
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/rust-analyzer-2026-12-14-android-28-arm64-v8a.release.tar.xz
+bin-sha: 91fd4e23da71eb6708bbce573a4c929317518d27075d1df167cccb0167df6cb6

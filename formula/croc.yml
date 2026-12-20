@@ -1,0 +1,5 @@
+summary: A command-line tool that allows you to easily and securely send files from one computer to another
+webpage: https://github.com/schollz/croc
+version: 11.7.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/croc-11.7.4-android-28-arm64-v8a.release.tar.xz
+bin-sha: d508c897a78964d4345cdd2340fe05f63dc4f4fabd3192a5eec81fcd107855cb

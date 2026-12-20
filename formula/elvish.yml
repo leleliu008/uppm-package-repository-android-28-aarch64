@@ -1,0 +1,5 @@
+summary: Friendly and expressive shell
+webpage: https://elv.sh/
+version: 0.21.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/elvish-0.21.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: ce1ed2727449e3093c4b3723426c47f165a8df34204d0d15e7fe532625069dc6

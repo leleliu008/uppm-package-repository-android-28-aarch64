@@ -1,0 +1,5 @@
+summary: Thin wrapper for Terraform e.g. for locking state
+webpage: https://terragrunt.gruntwork.io/
+version: 1.2.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/terragrunt-1.2.4-android-28-arm64-v8a.release.tar.xz
+bin-sha: 8c83814f44495d4030864be01c61f6e8265c6f45ebc1a3bb8c817817cd1596ac

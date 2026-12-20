@@ -1,0 +1,5 @@
+summary: A command-line utility for converting text from one encoding to another
+webpage: https://www.gnu.org/software/libiconv
+version: 1.19.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/iconv-1.19.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: 54c298ab9d87008a5377bcfe1b4f9def5ec1058afe5f13ef5adeb76134a138d6

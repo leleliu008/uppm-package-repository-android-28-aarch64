@@ -1,0 +1,5 @@
+summary: A command-line tool similar to rsync but optimised for transfering single large files across the network
+webpage: https://zsync.moria.org.uk/
+version: 0.8.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.2/zsync-0.8.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 477bb20f4f13a8515a5757e0646d93319e11cee9030f3374dbc8153fbe440363

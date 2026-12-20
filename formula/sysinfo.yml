@@ -1,0 +1,5 @@
+summary: A command-line tool to show your currently running system information
+webpage: https://github.com/leleliu008/sysinfo
+version: 2026.12.20
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/sysinfo-2026.12.20-android-28-arm64-v8a.release.tar.xz
+bin-sha: 70e0a9b636fdcb1f733b84bfaf012c6a141121bc0b499fc3a627b83386f362e0

@@ -1,0 +1,5 @@
+summary: X.Org XML-XCB protocol descriptions for libxcb code generation
+webpage: https://xorg.freedesktop.org/
+version: 1.17.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/xcb-proto-1.17.0-android-aarch64.release.tar.xz
+bin-sha: 01b1e0992793d7ddaf495d8504842fd248ac1cfec7af2dac5974ad20a43467ee

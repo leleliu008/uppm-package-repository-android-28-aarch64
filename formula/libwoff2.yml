@@ -1,0 +1,5 @@
+summary: Utilities to create and convert Web Open Font File (WOFF) files
+webpage: https://github.com/google/woff2
+version: 1.0.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libwoff2-1.0.3-android-28-arm64-v8a.release.tar.xz
+bin-sha: 41d365e5599c8eee0bc2906b6731acf151b6a12d776f617c7e62f84a5e3fce8d

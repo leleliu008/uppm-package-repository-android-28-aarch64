@@ -1,0 +1,5 @@
+summary: An open source graph visualization software
+webpage: https://www.graphviz.org/
+version: 16.1.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/graphviz-16.1.2-android-28-arm64-v8a.release.tar.xz
+bin-sha: 7e08dfc4def97950fee43fb439cea2ab9087dd47ae0bc7a1cfcdae97deb33d3e

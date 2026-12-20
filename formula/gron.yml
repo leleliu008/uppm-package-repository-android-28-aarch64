@@ -1,0 +1,5 @@
+summary: Make JSON greppable
+webpage: https://github.com/tomnomnom/gron
+version: 0.7.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/gron-0.7.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: fbfacf1dd5365f7b6b812c9517eb5dd33fa81e85568100fb46f44208e64fa3d3

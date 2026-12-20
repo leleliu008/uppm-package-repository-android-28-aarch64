@@ -1,0 +1,5 @@
+summary: flock(1) locks files
+webpage: https://github.com/discoteq/flock
+version: 0.4.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/flock-0.4.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: afb88cd36b7a9ba87b9bf7e80809ea8b9470b0fad8211b23afff5e062b7e7eb2

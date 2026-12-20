@@ -1,0 +1,5 @@
+summary: Yet another assembler, a complete reimplementation of NASM
+webpage: https://yasm.tortall.net
+version: 1.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.2/yasm-1.3.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 54768ed99bbc5c6d1c9ee69c830586671d0bd42878f231e88ab4ab1c3630bbeb

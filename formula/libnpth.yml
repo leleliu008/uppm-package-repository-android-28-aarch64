@@ -1,0 +1,5 @@
+summary: New GNU portable threads library
+webpage: https://www.gnupg.org/software/npth/
+version: 1.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libnpth-1.8-android-28-arm64-v8a.release.tar.xz
+bin-sha: cba9d1ce369701c8e2cda6f2f9f633228730ee5dd29e4a754d051a45255b1256

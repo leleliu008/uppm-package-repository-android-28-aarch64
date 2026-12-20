@@ -1,0 +1,5 @@
+summary: A fast, SAX-like Markdown parser for C
+webpage: https://github.com/mity/md4c
+version: 0.6.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/md4c-0.6.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 17e3b076cbe697b67d0417840c5bc26ff409948681800a9eacfbf75f27d86dc4

@@ -1,0 +1,5 @@
+summary: JSON, YAML, TOML, XML, and CSV query and modification tool
+webpage: https://github.com/TomWright/dasel
+version: 3.12.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/dasel-3.12.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: a4e1edba29d40fd6295bfadacec063787206faab03913c0eb1de46ed4551f57b

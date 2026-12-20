@@ -1,0 +1,5 @@
+summary: Universal Prebuild Package Manager
+webpage: https://github.com/leleliu008/uppm
+version: 0.15.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/uppm-0.15.3-android-28-arm64-v8a.release.tar.xz
+bin-sha: 15a1cc238e182a466534494d529a32375b01dfe613b188e70011e462964b4e35

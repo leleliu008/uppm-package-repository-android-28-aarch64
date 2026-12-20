@@ -1,0 +1,5 @@
+summary: Convert character set (charsets)
+webpage: https://github.com/rrthomas/recode
+version: 3.7.17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/librecode-3.7.17-android-28-arm64-v8a.release.tar.xz
+bin-sha: 2066eb8f2b7858ee6ca31e8c3034075fe79f149883cdd6bd7140911f0125b73d

@@ -1,0 +1,5 @@
+summary: MP3 player
+webpage: https://www.mpg123.de/
+version: 1.34.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libmpg123-1.34.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: a1f536aeace501b4c45bbb18d0454c7ecd9b5611111b6921c30cfff106a95c82

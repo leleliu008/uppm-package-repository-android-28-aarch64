@@ -1,0 +1,5 @@
+summary: C library for encoding .opus files
+webpage: https://opus-codec.org/
+version: 0.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libopusenc-0.3-android-28-arm64-v8a.release.tar.xz
+bin-sha: 0e7b7b31a77ae4e2ebbaf76c05a97a025c5e42aaea0d1d5e0962e3385f5cbc3f

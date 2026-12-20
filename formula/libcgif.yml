@@ -1,0 +1,5 @@
+summary: A fast and lightweight GIF encoder written in C
+webpage: https://github.com/dloebl/cgif
+version: 0.5.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libcgif-0.5.4-android-28-arm64-v8a.release.tar.xz
+bin-sha: de35395be1335a1248a687f12da8de0a64cf2d78a007a7d4d6e896cc564fcf8e

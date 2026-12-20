@@ -1,0 +1,5 @@
+summary: Library for parsing mms and mmsh network streams
+webpage: https://sourceforge.net/projects/libmms/
+version: 0.6.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libmms-0.6.4-android-28-arm64-v8a.release.tar.xz
+bin-sha: a2452c186a6736ebebefac9bb234dfb7d03fe4c01e0ef7a3083ef92453dab7af

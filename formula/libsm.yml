@@ -1,0 +1,5 @@
+summary: X.Org Session Management Library
+webpage: https://xorg.freedesktop.org/
+version: 1.2.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libsm-1.2.6-android-28-arm64-v8a.release.tar.xz
+bin-sha: 59358b94a4b8fb660849efe2410207810567b76c5fbb52fdd70c5af2708b5167

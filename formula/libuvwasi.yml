@@ -1,0 +1,5 @@
+summary: WASI syscall API built atop libuv
+webpage: https://github.com/nodejs/uvwasi
+version: 0.0.23
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libuvwasi-0.0.23-android-28-arm64-v8a.release.tar.xz
+bin-sha: 3a65aa14719960f1769e66a3908a3d52bfb99085a28525ac5e1cf0657e0bde70

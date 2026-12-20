@@ -1,0 +1,5 @@
+summary: YAML parser and emitter written in C++ for YAML 1.2 spec
+webpage: https://github.com/jbeder/yaml-cpp
+version: 0.9.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libyaml-cpp-0.9.0-android-28-arm64-v8a.release.tar.xz
+bin-sha: 8d6f9b34e3bad26f4034891c5fdda8418f2ce4f68d32c96d43ccf4d1668724e7

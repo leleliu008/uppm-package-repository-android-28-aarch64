@@ -1,0 +1,5 @@
+summary: Implementation of extended-Rice lossless compression algorithm
+webpage: https://support.hdfgroup.org/HDF5/release/obtain5.html#extlibs
+version: 2.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/szip-2.1.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: 0c6aaf05083d97e86f2dee98b154a437badb422dba6c3f7ce388dc1f9a708f32

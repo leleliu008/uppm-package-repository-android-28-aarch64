@@ -1,0 +1,5 @@
+summary: A free and open source distributed version control system with speed and efficiency
+webpage: https://git-scm.com/
+version: 2.56.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/git-2.56.1-android-28-arm64-v8a.release.tar.xz
+bin-sha: 7ee4e4cab01408ad40ce3c8e2feaf63419d0bd12329b9d0776c48acc9d4fec37

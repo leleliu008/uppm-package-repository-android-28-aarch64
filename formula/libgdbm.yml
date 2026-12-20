@@ -1,0 +1,5 @@
+summary: GNU database manager
+webpage: https://www.gnu.org/software/gdbm
+version: 1.26
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libgdbm-1.26-android-28-arm64-v8a.release.tar.xz
+bin-sha: 72247661ef3f5f3c622f9e41aabe6d48373d5883c25f583c42d288b8a0e32a69

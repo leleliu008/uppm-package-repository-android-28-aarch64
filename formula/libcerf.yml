@@ -1,0 +1,5 @@
+summary: Numeric library for complex error functions
+webpage: https://jugit.fz-juelich.de/
+version: 3.10
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/libcerf-3.10-android-28-arm64-v8a.release.tar.xz
+bin-sha: ae3b25e277d957c711fb111d0123c4fc0cccbe70630b22b6bd6bbdd9dfd01249

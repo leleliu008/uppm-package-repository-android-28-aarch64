@@ -1,0 +1,5 @@
+summary: Library for large linear classification
+webpage: https://github.com/cjlin1/liblinear
+version: 2.50
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-28-aarch64/releases/download/2026.12.20.1/liblinear-2.50-android-28-arm64-v8a.release.tar.xz
+bin-sha: 8f6006cb225dd3d1bec62862f7b288099d1904ed2f4a2dee1ca340ae36d02c9e
